@@ -19,6 +19,9 @@ It has the book lines, play against Stockfish, lessons from zero and saved progr
 
 Open the website, or download `index.html` and open it in a browser. Keep the PDF files in the same folder.
 
+## FORQUEX
+صفحة ألغاز تكتيك | Tactics puzzles: [forquex.html](forquex.html)
+
 ## تواصل | Contact
 [Lichess: SaragossaOpening](https://lichess.org/@/SaragossaOpening) · [Lichess: HOUWAYDI](https://lichess.org/@/HOUWAYDI) · [Reddit](https://www.reddit.com/user/HOUWAYDI)
 
